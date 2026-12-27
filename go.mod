@@ -1,8 +1,6 @@
 module github.com/glasskube/cert-manager-webhook-exoscale
 
-go 1.23.8
-
-toolchain go1.24.11
+go 1.25
 
 require (
 	github.com/cert-manager/cert-manager v1.16.3
@@ -57,7 +55,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.17.11 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/leodido/go-urn v1.4.0 // indirect
 	github.com/magiconair/properties v1.8.9 // indirect
